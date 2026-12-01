@@ -60,8 +60,9 @@ xapp_sub_oran_sm:
             - name: CARR.MUPDSCHMCSDist.BinX
             - name: CARR.WBCQIDist.BinX.BinY.BinZ
             - name: L1M.DL-SS-SINR.SSB
-            - name: L1M.UL-SRS-RSRP
+            - name: L1M.DL-SS-RSRP.SSB
             - name: MR.SS-RSRQPerSSB.Bin
+            - name: MR.SS-SINRPerSSB.Bin
     2:
         name: kpm
         periodicity_ms: 500
@@ -80,8 +81,7 @@ xapp_sub_oran_sm:
             - name: CARR.MUPDSCHMCSDist.BinX
             - name: CARR.WBCQIDist.BinX.BinY.BinZ
             - name: L1M.DL-SS-SINR.SSB
-            - name: L1M.UL-SRS-RSRP
-            - name: MR.SS-RSRQPerSSB.Bin
+            - name: L1M.DL-SS-RSRP.SSB
     3:
         name: kpm
         periodicity_ms: 500
@@ -90,4 +90,6 @@ xapp_sub_oran_sm:
         actions:
             - name: DRB.PdcpSduVolumeDL
             - name: DRB.PdcpSduVolumeUL
+            - name: MR.SS-RSRQPerSSB.Bin
+            - name: MR.SS-SINRPerSSB.Bin
 
